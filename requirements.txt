@@ -1,0 +1,7 @@
+streamlit>=1.35.0
+pandas
+numpy
+scikit-learn
+tensorflow  # Or torch, depending on what your LSTM uses
+requests
+plotly      # Recommended for interactive Streamlit charts
